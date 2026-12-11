@@ -1,0 +1,1 @@
+cd into src and run with python3.15.2 main.py
